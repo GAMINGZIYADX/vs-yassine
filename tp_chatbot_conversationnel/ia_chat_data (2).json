@@ -527,5 +527,155 @@
       "j'aimerais",
       "j'ai besoin"
     ]
-  }
+  },
+  "filieres": [
+    {
+      "nom": "Bureauticien Certifié en Microsoft Office Spécialiste",
+      "domaine": "bureautique",
+      "niveau": "debutant",
+      "details": "niveau Technicien, 380 heures, cours du jour",
+      "debouches": "informaticien bureautique certifié en PME/PMI ou en administration (automatisation des tâches de gestion)",
+      "declencheurs": [
+        "Microsoft Office",
+        "Word",
+        "Excel",
+        "Access",
+        "Outlook",
+        "MOS",
+        "Microsoft Office Specialist",
+        "Microsoft Office Spécialiste"
+      ]
+    },
+    {
+      "nom": "Certification Microsoft Office Spécialiste - Excel",
+      "domaine": "bureautique",
+      "niveau": "debutant",
+      "details": "formation qualifiante, niveau Technicien, cours du jour",
+      "debouches": "maîtrise certifiée du tableur pour les métiers de gestion",
+      "declencheurs": [
+        "Excel"
+      ]
+    },
+    {
+      "nom": "Certification Microsoft Office Spécialiste - Word",
+      "domaine": "bureautique",
+      "niveau": "debutant",
+      "details": "formation qualifiante, niveau Technicien, cours du jour",
+      "debouches": "maîtrise certifiée du traitement de texte",
+      "declencheurs": [
+        "Word"
+      ]
+    },
+    {
+      "nom": "Certification Microsoft Office Spécialiste - Access",
+      "domaine": "bureautique",
+      "niveau": "bases",
+      "details": "formation qualifiante, niveau Technicien, cours du jour",
+      "debouches": "gestion de bases de données bureautiques",
+      "declencheurs": [
+        "Access",
+        "SQL"
+      ]
+    },
+    {
+      "nom": "Certification Microsoft Office Spécialiste - Outlook",
+      "domaine": "bureautique",
+      "niveau": "debutant",
+      "details": "30 heures en présentiel",
+      "debouches": "gestion certifiée de la messagerie et du calendrier",
+      "declencheurs": [
+        "Outlook"
+      ]
+    },
+    {
+      "nom": "Certification Microsoft Office Spécialiste - PowerPoint",
+      "domaine": "bureautique",
+      "niveau": "debutant",
+      "details": "formation qualifiante, niveau Technicien, cours du jour",
+      "debouches": "création certifiée de présentations",
+      "declencheurs": [
+        "PowerPoint"
+      ]
+    },
+    {
+      "nom": "CFCP - Certified Fundamental Cybersecurity Practitioner",
+      "domaine": "cybersecurite",
+      "niveau": "debutant",
+      "details": "certification OFPPT, niveau fondamental",
+      "debouches": "bases : protection des systèmes d'information, mesures de sécurité, détection et réponse aux incidents, sensibilisation des collaborateurs",
+      "declencheurs": [
+        "CFCP"
+      ]
+    },
+    {
+      "nom": "CTIA - Certified Threat Intelligence Associate",
+      "domaine": "cybersecurite",
+      "niveau": "bases",
+      "details": "certification OFPPT, niveau associé",
+      "debouches": "collecte et analyse du renseignement sur les menaces, détection des cybermenaces, conformité",
+      "declencheurs": [
+        "CTIA"
+      ]
+    },
+    {
+      "nom": "CCAA - Certified Cybersecurity Advanced Analyst",
+      "domaine": "cybersecurite",
+      "niveau": "avance",
+      "details": "certification OFPPT, niveau avancé",
+      "debouches": "analyste en cybersécurité : analyse forensique, hacking éthique, réponse aux incidents, conformité",
+      "declencheurs": [
+        "CCAA"
+      ]
+    },
+    {
+      "nom": "MOOCs d'initiation à l'IA (Coursera, Udemy, OpenClassrooms)",
+      "domaine": "ia",
+      "niveau": "debutant",
+      "details": "en ligne, souvent gratuits",
+      "debouches": "premières bases en IA sans expérience préalable, pour tester son intérêt",
+      "declencheurs": [
+        "Coursera",
+        "Udemy",
+        "OpenClassrooms",
+        "edX",
+        "Kaggle",
+        "bootcamp"
+      ]
+    },
+    {
+      "nom": "Cursus en informatique ou en mathématiques appliquées",
+      "domaine": "ia",
+      "niveau": "bases",
+      "details": "licence puis master",
+      "debouches": "socle solide (programmation, statistiques, algèbre linéaire) pour évoluer vers data analyst, data engineer ou développeur d'algorithmes",
+      "declencheurs": [
+        "licence",
+        "Python",
+        "SQL",
+        "Pandas",
+        "data analyst",
+        "data engineer"
+      ]
+    },
+    {
+      "nom": "Master spécialisé en intelligence artificielle",
+      "domaine": "ia",
+      "niveau": "avance",
+      "details": "master, environ 2 ans",
+      "debouches": "data scientist, ingénieur en apprentissage automatique, chercheur en IA, spécialiste en vision par ordinateur",
+      "declencheurs": [
+        "master",
+        "doctorat",
+        "thèse",
+        "data scientist",
+        "ingénieur en IA",
+        "TensorFlow",
+        "Keras",
+        "PyTorch",
+        "scikit-learn",
+        "deep learning",
+        "machine learning"
+      ]
+    }
+  ]
 }
