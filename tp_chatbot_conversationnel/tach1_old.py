@@ -278,3 +278,21 @@ while True:
         write_state()
     print("state =", end=" ")
     pprint(state, sort_dicts=False)
+
+def extract_entities(text, states):
+    labels = ["interet", "competence",  "niveau", "metiers", "outils", ]
+    entities = model.predict_entities(
+        text,
+        labels,
+        threshold=0.5
+    )
+    for ent in entities:
+        print(
+            ent("text"),
+             "=>",
+             ent("label"),
+              "Score",
+            round(ent["score"], 3)
+        )
+        states[ent["label"]].append(ent["text"])
+        

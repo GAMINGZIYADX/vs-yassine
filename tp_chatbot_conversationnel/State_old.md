@@ -2,15 +2,15 @@
 
 | Slot | Valeur |
 |---|---|
-| intention | Compétences |
+| intention | — |
 | type_question | — |
-| domaine_ia | IA |
-| metier | data scientist |
-| langage | Python |
-| framework | TensorFlow |
+| domaine_ia | — |
+| metier | — |
+| langage | — |
+| framework | — |
 | plateforme | — |
-| formation | licence |
-| secteur | informatique |
+| formation | — |
+| secteur | — |
 | prix | — |
 | modalite | — |
 | etablissement | — |
@@ -18,4 +18,3 @@
 | logiciel | — |
 
 ## Historique
-1. Je m'intéresse à l'IA, je maîtrise Python et les statistiques, niveau licence en informatique, et mon objectif est de devenir data scientist avec TensorFlow → *Compétences*
