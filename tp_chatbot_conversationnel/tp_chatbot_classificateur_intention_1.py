@@ -513,7 +513,7 @@ def obtenir_champs_manquants(state):
 
 # --- Test de la conversation ---
 while True:
-    texte = input("Utilisateur (kteb 'exit' bach tkhrej) : ")
+    texte = input("Utilisateur (Type 'exit' to quit) : ")
     if texte.lower() == "exit":
         break
         
@@ -522,9 +522,9 @@ while True:
     
     print("State mis à jour :", state)
     if champs_manquants:
-        print("Baqi khassna n3erfo :", champs_manquants)
+        print("Champs manquants :", champs_manquants)
     else:
-        print("Kolchi t3emmer! L'profil kaml.")
+        print("État complet, Merci pour votre temps.")
     print("-" * 50)
 
 # %%
@@ -573,6 +573,14 @@ def extraire_entitions(txt):
     #print(f"class max : {class_max}")
     return class_max, score_max
 
+
+def get_response(tag):
+    # """Kat-qleb f JSON 3la l'intent li tag dyalo = tag, w kat-rje3 réponse dyalo."""
+        for intent in data["intents"]:
+            if intent["tag"] == tag:
+                return random.choice(intent["responses"])
+        return get_response("inconnu")
+
 # %%
 reponse_inconnu = [i for i in data["intents"] if i["tag"] == "inconnu"][0]["responses"][0]
 
@@ -597,28 +605,28 @@ def gestionnaire_dialogue(msg,states):
     elif intention == "inconnu":
         return reponse_inconnu
     elif intention == "salutation":
-        pass
+        return get_response(salutation)
     elif intention == "presentation_pole":
-        pass
+        return get_response(presentation_pole)
     elif intention == "liste_filieres":
-        pass
+        return get_response(liste_filieres)
     elif intention == "orientation":
-        pass
+        return get_response(orientation)
     elif intention == "interets":
-        pass
+        return get_response(interets)
     elif intention == "competences":
-        pass
+        return get_response(competences)
     elif intention == "programme_formation":
-        pass
+        return get_response(programme_formation)
     elif intention == "metiers":
-        pass
+        return get_response(metiers)
     elif intention == "debouches":
-        pass
+        return get_response(debouches)
     elif intention == "conseils":
-        pass
+        return get_response(conseils)
     elif intention == "reformulation":
-        pass
+        return get_response(reformulation)
     else:
-        pass
+        return get_response("inconnu")
 
     return reponse_inconnu
